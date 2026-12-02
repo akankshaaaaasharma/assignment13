@@ -1,4 +1,4 @@
-# JWT Login and Registration with Playwright Tests
+# JWT- Login and Registration with Playwright Tests
 
 FastAPI app with JWT login/registration, simple HTML pages, Playwright E2E tests, and a GitHub Actions pipeline that pushes a Docker image.
 
